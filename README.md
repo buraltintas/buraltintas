@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Burak 👋</h1>
 
 <p align="center">
-Frontend Developer · React / React Native · End-to-end product delivery · Product-minded
+Frontend Developer · React / React Native · Product-minded · End-to-end delivery
 </p>
 
 <p align="center">
@@ -24,11 +24,9 @@ I mostly work on:
 * mobile + web applications with React & React Native
 * backend APIs and services with Node.js, Go and .NET
 
-I also build and ship my own products end-to-end, from frontend and backend development to cloud deployment and mobile app publishing.
+I also build and ship my own products end-to-end — from frontend and backend development to cloud deployment and publishing mobile apps on the App Store and Google Play.
 
-I care about **long-term maintainability and product quality**, not just “making it work”.
-
-Outside software, I'm also into **3D printing and maker projects**, and I use my 3D printer almost every day.
+I care about **long-term maintainability and product quality**, not just making things work.
 
 ---
 
@@ -38,7 +36,7 @@ Outside software, I'm also into **3D printing and maker projects**, and I use my
 
 * React, React Native, Next.js
 * JavaScript, TypeScript
-* Redux Toolkit, Zustand, React Query
+* Redux Toolkit, Zustand, React Query / TanStack Query
 * SSR, BFF, PWA, WebViews
 
 **Backend & APIs**
@@ -47,7 +45,8 @@ Outside software, I'm also into **3D printing and maker projects**, and I use my
 * Go
 * .NET / ASP.NET Core
 * REST APIs
-* PostgreSQL, Firebase
+* PostgreSQL
+* Firebase
 
 **Cloud & Delivery**
 
@@ -61,7 +60,7 @@ Outside software, I'm also into **3D printing and maker projects**, and I use my
 
 **Architecture & Tooling**
 
-* Design Systems / UiKit / Web Components
+* Design Systems / UI Kits / Web Components
 * API-driven UI
 * Domain Driven Design
 * Testing with Jest / React Testing Library
@@ -81,6 +80,14 @@ Outside software, I'm also into **3D printing and maker projects**, and I use my
 * OpenAI API
 * Cursor
 * GitHub Copilot
+
+---
+
+### 🔧 Beyond code
+
+Outside software, I'm into **3D printing and maker projects**, motorcycles, gardening, and small electronics & woodworking projects.
+
+I use my 3D printer almost every day and enjoy building, fixing and improving things — whether it's software, something around the house, or something coming off the printer.
 
 ---
 
