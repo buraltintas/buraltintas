@@ -24,7 +24,7 @@ I mostly work on:
 * mobile + web applications with React & React Native
 * backend APIs and services with Node.js, Go and .NET
 
-I also build and ship my own products end-to-end, from the frontend and backend to deployment and mobile app stores.
+I also build and ship my own products end-to-end, from frontend and backend development to cloud deployment and mobile app publishing.
 
 I care about **long-term maintainability and product quality**, not just “making it work”.
 
@@ -49,13 +49,23 @@ Outside software, I'm also into **3D printing and maker projects**, and I use my
 * REST APIs
 * PostgreSQL, Firebase
 
+**Cloud & Delivery**
+
+* Google Cloud Platform
+* Cloud Run
+* Firebase
+* CI/CD
+* App Store Connect
+* Google Play Console
+* iOS & Android release workflows
+
 **Architecture & Tooling**
 
 * Design Systems / UiKit / Web Components
 * API-driven UI
 * Domain Driven Design
 * Testing with Jest / React Testing Library
-* Git & CI/CD
+* Git
 
 **Styling**
 
