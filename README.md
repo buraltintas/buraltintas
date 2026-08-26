@@ -5,6 +5,10 @@ Frontend Developer · React / React Native · Product-minded · End-to-end deliv
 </p>
 
 <p align="center">
+Forward Deployed Engineer
+</p>
+
+<p align="center">
 Currently building large-scale reservation & hospitality products across
 <a href="https://www.protel.com.tr/" target="_blank"><b>PROTEL</b></a> &
 <a href="https://simprasuite.com/" target="_blank"><b>SIMPRA</b></a>
