@@ -95,6 +95,10 @@ I use my 3D printer almost every day and enjoy building, fixing and improving th
 
 ---
 
+[![GitHarbour Stats](https://git-harbour-866043576756.europe-west1.run.app/widgets/buraltintas.svg?theme=dark)](https://git-harbour-866043576756.europe-west1.run.app/u/buraltintas)
+
+---
+
 ### 🌍 Find me elsewhere
 
 * 💼 [LinkedIn](https://linkedin.com/in/burak--altintas)
