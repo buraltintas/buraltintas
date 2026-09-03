@@ -1,11 +1,7 @@
 <h1 align="center">Hi, I'm Burak 👋</h1>
 
 <p align="center">
-Frontend Developer · React / React Native · Product-minded · End-to-end delivery
-</p>
-
-<p align="center">
-Forward Deployed Engineer
+Frontend Developer · Product-minded · Full Stack End-to-end delivery · Forward Deployed Engineer
 </p>
 
 <p align="center">
