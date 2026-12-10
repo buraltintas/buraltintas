@@ -4,7 +4,7 @@ Frontend Developer at [Protel](https://www.protel.com.tr/) & [Simpra](https://si
 
 ## Work
 
-At Protel & Simpra I work on hotel and restaurant products, today mainly Resort Manager and Portal UI. I built v2 of the shared UiKit and Widget libraries (Lit, Web Components) that 6-7 products use, and the AI assistant that helps guests book online on CheckandPlace.
+At Protel & Simpra I work on hotel and restaurant products, today mainly Protel One and Portal Cloud. I built v2 of the shared UiKit and Widget libraries (Lit, Web Components) that 6-7 products use, and the AI assistant that helps guests book online on CheckandPlace.
 
 Most of my time goes to:
 
