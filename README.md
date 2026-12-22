@@ -5,7 +5,7 @@
 </picture>
 
 Builder, solver. Frontend developer by day, from Antalya, Türkiye.\
-I build web and mobile projects end to end, from the backend to the App Store and Google Play, with React, React Native, Next.js, TypeScript and Go.\
+I build web and mobile projects end to end, from the backend to the App Store and Google Play, with whatever the project needs.\
 I also solder, 3D print and fix things around the house.
 
 My own products:\
