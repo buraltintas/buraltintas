@@ -15,7 +15,6 @@ My own products:\
 [day-zero-kit](https://github.com/buraltintas/day-zero-kit), an open-source setup guide and AI agent skills for starting a new product\
 and [the rest](https://burak-altintas.com/projects)
 
-At work I build hotel and restaurant software at [Protel](https://www.protel.com.tr/) & [Simpra](https://simprasuite.com/)\
-My 3D printer runs almost every day, so my year of contributions is also [a skyline you can print](https://github.com/buraltintas/buraltintas/blob/main/skyline-2026.stl)
+At work I build hotel and restaurant software at [Protel](https://www.protel.com.tr/) & [Simpra](https://simprasuite.com/)
 
 [website](https://burak-altintas.com) · [linkedin](https://www.linkedin.com/in/burak--altintas/) · [medium](https://medium.com/@baltintas) · [email](mailto:hello@burak-altintas.com) · [llms.txt](https://burak-altintas.com/llms.txt)
